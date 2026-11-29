@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; frame-src 'self' about: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Tracebrief · Playwright evidence editor</title><style>/*APP_CSS*/</style></head>
+<body><header class="mast"><div class="wrap bar"><div class="wordmark"><span class="mark" aria-hidden="true">≋</span> Tracebrief</div><span class="local"><i></i> Offline workspace</span></div></header>
+<main class="wrap">
+<section id="landing" class="landing"><div class="intro"><div class="eyebrow">PLAYWRIGHT TRACE EDITOR</div><h1>Build a shareable<br><em>failure report.</em></h1><p>Choose the steps, request fields and screenshot regions a maintainer needs. Review the result before sharing.</p>
+<div class="buttons"><button class="primary open">Open trace ZIP</button><button id="demo">Try checkout demo</button></div>
+<div class="drop" id="drop">Drop a Playwright trace.zip here <small>128 MiB maximum · Processed on this device</small></div></div>
+<div class="specimen"><div class="paper"><span class="eyebrow">EXAMPLE REPORT</span><h2>Checkout failure</h2><div class="rule"></div><small>REVIEWED STEP</small><h3>Wait for confirmation</h3><strong class="failure">Failed</strong><p>The confirmation never appeared.</p><div class="rule"></div><small>NETWORK EVIDENCE</small><code>POST　/api/orders　503</code></div></div></section>
+<section id="workspace" hidden>
+<div class="workspace-head"><div><div class="eyebrow">EVIDENCE WORKSPACE</div><h1 id="fileName">Trace</h1><p id="fileStats" class="muted"></p></div><button class="open">Open another ZIP</button></div>
+<div class="layout"><section class="pane source"><div class="pane-head"><h2>Trace evidence</h2><span class="tag">PRIVATE</span></div>
+<div class="tabs"><button id="actionsTab" aria-pressed="true">Actions</button><button id="networkTab" aria-pressed="false">Network</button></div>
+<div class="filter"><input id="filter" type="search" placeholder="Filter actions" aria-label="Filter source items"><button id="failureJump">Find failure</button></div>
+<div id="rows" class="rows"></div><div class="pager"><button id="prev" aria-label="Previous page">←</button><span id="pageInfo"></span><button id="next" aria-label="Next page">→</button></div></section>
+<section class="pane inspector"><div class="pane-head"><h2>Inspector</h2><span class="tag">PRIVATE</span></div><div id="detail"></div></section>
+<aside class="pane draft"><div class="pane-head"><h2>Your report</h2></div><label>Report title<input id="title" maxlength="160" value="Browser failure report"></label><label>Context<textarea id="note" maxlength="4000" rows="3" placeholder="What did you expect to happen?"></textarea></label><div class="rule"></div><div id="selection"></div><button id="review" class="primary" disabled>Review export →</button></aside></div></section>
+<p role="status" id="status" aria-live="polite"></p><input id="file" hidden type="file" accept=".zip,application/zip">
+<dialog id="preview"><div class="dialog-head"><div><div class="eyebrow">RECIPIENT VIEW</div><h2>Export preview</h2></div><button id="close">Back to editing</button></div><div class="tabs"><button id="htmlTab" aria-pressed="true">Offline HTML</button><button id="mdTab" aria-pressed="false">GitHub Markdown</button></div><iframe id="rendered" title="Exact exported HTML" sandbox></iframe><pre id="mdView" hidden></pre><div class="dialog-foot"><span id="formatHelp"></span><button class="primary" id="save">Download HTML</button></div></dialog>
+</main><template id="licenses">/*NOTICES*/</template><script>/*JSZIP*/</script><script>/*TRACE*/</script><script>/*REPORT*/</script><script>/*APP*/</script></body></html>

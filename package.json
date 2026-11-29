@@ -1,0 +1,15 @@
+{
+  "name": "tracebrief",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An offline evidence editor for Playwright traces",
+  "license": "MIT",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "test": "node tests/browser.cjs",
+    "demo": "node tests/make-demo.cjs && python3 scripts/clean_demo.py && python3 scripts/build.py"
+  },
+  "devDependencies": {
+    "playwright": "1.57.0"
+  }
+}
